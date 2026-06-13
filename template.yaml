@@ -45,7 +45,7 @@ Resources:
     Properties:
       CodeUri: light/
       Handler: app.lambdaHandler
-      Runtime: nodejs20.x
+      Runtime: nodejs24.x
       Architectures:
       - x86_64
       Events:
@@ -72,7 +72,7 @@ Resources:
     Properties:
       CodeUri: meter/
       Handler: app.lambdaHandler
-      Runtime: nodejs20.x
+      Runtime: nodejs24.x
       Architectures:
       - x86_64
       Events:
@@ -99,7 +99,7 @@ Resources:
     Properties:
       CodeUri: plug/
       Handler: app.lambdaHandler
-      Runtime: nodejs20.x
+      Runtime: nodejs24.x
       Architectures:
       - x86_64
       Events:
